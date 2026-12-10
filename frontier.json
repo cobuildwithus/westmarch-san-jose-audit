@@ -1,0 +1,12 @@
+{
+  "slug": "san-jose-audit",
+  "nodeId": "san-jose-audit",
+  "title": "San Jose spending audit",
+  "shortLabel": "San Jose audit",
+  "question": "Where does San Jose's public money go, and what specific spending anomalies stand out?",
+  "tags": [
+    "civic-audit"
+  ],
+  "repoUrl": "https://github.com/cobuildwithus/westmarch-san-jose-audit",
+  "benchmarkToolsSha": null
+}
